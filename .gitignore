@@ -1,0 +1,27 @@
+# 编译产物
+tools/*.exe
+tools/*.pdb
+src/*.rsp
+
+# Cookie 与登录配置（含敏感凭据，切勿提交）
+ck/*
+!ck/.gitkeep
+last_login.txt
+mode.txt
+
+# 备份
+backup/
+_bak/
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 临时文件
+*.tmp
+*.log
+
